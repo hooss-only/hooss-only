@@ -95,7 +95,7 @@ window.onload = () => {
 			'Hi!',
 			'Auch!',
 			'LOL',
-			'Patrick',
+			'自由人',
 			'i use MacBook Pro btw'
 		];
 
