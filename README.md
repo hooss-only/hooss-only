@@ -11,4 +11,4 @@ C, Assembly, Python
 [github](https://github.com/sponsors/hooss-only) [ko-fi](https://ko-fi.com/hooss)
 
 [네이버 블로그](https://blog.naver.com/hooss_only)<br>
-[visit my homepage](https://hooss-only.github.io/hooss-only/)
+[visit my homepage](https://hooss.tech/)
